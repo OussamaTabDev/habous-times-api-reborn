@@ -1,0 +1,25 @@
+{
+  "name": "@oussama-tabdev/habous-times-api-reborn",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A refreshed, open-source API for Moroccan prayer times from the Ministry of Habous — reborn from creskopper/habous-prayer-times-api.",
+  "license": "MIT",
+  "author": "OussamaTabDev",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/app.js && node --test"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
+  }
+}
